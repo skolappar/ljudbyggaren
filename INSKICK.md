@@ -10,7 +10,7 @@ Ljudbyggaren tränar avkodningens första steg i svenska åk 1–3: att höra hu
 
 Kotten säger ett ord. Barnet trycker på bokstäverna i lådan och de hamnar i rutorna i den ordning de trycks – tryck på en fylld ruta för att ta tillbaka bokstaven. När alla rutor är fyllda kontrolleras ordet direkt. Örat högst upp säger ordet igen, hur många gånger som helst, och varje ord sägs i sin helhet, aldrig bokstav för bokstav, så att barnet själv får göra ljudanalysen.
 
-Nivå 1 tar korta ljudenliga ord (sol, bil, mat, fot, ros). Nivå 2 tar fyra ljud med två konsonanter i rad (fisk, blom, sten, gris, svan). Nivå 3 tar tvåstaviga ord (kanin, banan, fågel, cykel, docka), där fler ljud måste hållas i minnet.
+Nivå 1 tar korta ljudenliga ord (sol, bil, mat, fot, ros). Nivå 2 tar fyra ljud med två konsonanter i rad (fisk, blad, sten, gris, svan). Nivå 3 tar tvåstaviga ord (kanin, banan, fågel, cykel, docka), där fler ljud måste hållas i minnet.
 
 I lådan ligger alltid två lockbeten – bokstäver som ser ut eller låter som en av ordets bokstäver (b och d, m och n, u och n, a och å, e och ä). Rätt ord ger en stjärna och ordet skrivs ut och läses upp. Fel ord kostar ingen stjärna: bokstäverna går tillbaka, och efter två försök pulserar nästa rätta bokstav. Femton ord i tre nivåer, ungefär fem minuter för en hel runda.
 

@@ -16,7 +16,7 @@ window.ORD = {
     ],
     2: [
       { ord: "fisk", extra: ["v", "e"] },
-      { ord: "blom", extra: ["p", "n"] },
+      { ord: "blad", extra: ["p", "å"] },
       { ord: "sten", extra: ["d", "ä"] },
       { ord: "gris", extra: ["k", "z"] },
       { ord: "svan", extra: ["f", "m"] }

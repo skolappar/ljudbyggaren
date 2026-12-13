@@ -12,7 +12,7 @@ Två brickor i lådan är lockbeten (b/d, m/n, u/n, a/å, e/ä).
 
 **Nivåer:**
 1. Tre ljud, ljudenliga ord: sol, bil, mat, fot, ros.
-2. Fyra ljud med två konsonanter i rad: fisk, blom, sten, gris, svan.
+2. Fyra ljud med två konsonanter i rad: fisk, blad, sten, gris, svan.
 3. Två stavelser, fem–sex bokstäver: kanin, banan, fågel, cykel, docka.
 
 **5-minuterssession:** 15 ord i tre nivåer à fem ord. Ett ord tar 10–25 sekunder.
